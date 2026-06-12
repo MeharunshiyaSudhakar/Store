@@ -55,7 +55,7 @@ const Footer = () => {
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
                             <div style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', color: 'var(--text-secondary)' }}>
                                 <MapPin size={18} style={{ flexShrink: 0, marginTop: '2px' }} />
-                                <span style={{ fontSize: '0.9rem' }}>123 Fashion Avenue, New York, NY 10001</span>
+                                <span style={{ fontSize: '0.9rem' }}>SH 172, Kamatchi Amman, kangeyam road, Tiruppur, Tamil Nadu 641604</span>
                             </div>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--text-secondary)' }}>
                                 <Phone size={18} style={{ flexShrink: 0 }} />
